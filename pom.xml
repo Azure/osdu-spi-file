@@ -57,7 +57,7 @@
     <lettuce.version>7.5.2.RELEASE</lettuce.version>
     <!-- lettuce-core 7.x requires Netty 4.2+; Spring Boot 4.0.9 manages 4.2.17.
          4.2.18.Final addresses High findings still present on 4.1.118 / 4.2.17. -->
-    <netty.version>4.2.19.Final</netty.version>
+    <netty.version>4.2.21.Final</netty.version>
     <!-- Override Spring Boot 4.0.9's Tomcat 11.0.24 with the latest patched 11.0.x -->
     <tomcat.version>11.0.27</tomcat.version>
     <!-- spring-cloud-starter pulls bcprov-jdk18on 1.80; CVE-2025-14813 needs >= 1.80.2 / 1.84 -->
